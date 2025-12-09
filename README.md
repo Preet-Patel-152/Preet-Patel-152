@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Preet 👋  
+**Aspiring Software Developer | Python | Backend | AI & Automation**
 
-<!--
-**Preet-Patel-152/Preet-Patel-152** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm building my skills in software development with a strong focus on **Python, backend development, and AI-powered tools**.  
+My goal is to break into the tech industry and eventually work in **Big Tech**.
 
-Here are some ideas to get you started:
+### 🔥 What I'm Working On
+- **AI-Powered Resume Analyzer** using FastAPI + OpenAI API  
+- Daily Python learning & mini projects  
+- Strengthening problem-solving through LeetCode  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+- **Languages:** Python, JavaScript  
+- **Backend:** FastAPI, REST APIs  
+- **Tools:** Git, GitHub, Docker (learning)  
+- **AI:** OpenAI API, automation tools  
+- **Databases:** SQLite, PostgreSQL (learning)
+
+### 📚 Current Focus
+- Python backend development  
+- Building production-ready projects  
+- LeetCode (to build a foundation for future Big Tech roles)
+
+### 📫 Connect With Me
+- **LinkedIn:** *(add yours here)*  
+- **GitHub:** You're already here 👀  
