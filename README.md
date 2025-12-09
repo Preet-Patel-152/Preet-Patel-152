@@ -22,5 +22,5 @@ My goal is to break into the tech industry and eventually work in **Big Tech**.
 - LeetCode (to build a foundation for future Big Tech roles)
 
 ### 📫 Connect With Me
-- **LinkedIn:** *(add yours here)*  
+- **LinkedIn:** https://www.linkedin.com/in/preet-patel-03a1b4268/  
 - **GitHub:** You're already here 👀  
